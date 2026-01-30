@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-01-23T16:09:11.671352",
+  "papers": [
+    {
+      "id": "mock1",
+      "title": "Novel Optimal Transport for Deep Learning",
+      "authors": [
+        "Test Author"
+      ],
+      "abstract": "This paper presents a novel approach...",
+      "domains": [
+        "optimal_transport"
+      ],
+      "mathematical_relevance_score": 0.85
+    },
+    {
+      "id": "mock2",
+      "title": "Information Geometry in Neural Networks",
+      "authors": [
+        "Another Author"
+      ],
+      "abstract": "We explore geometric approaches...",
+      "domains": [
+        "information_geometry"
+      ],
+      "mathematical_relevance_score": 0.78
+    }
+  ],
+  "total_papers": 2
+}

@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-01-23T16:09:11.673744",
+  "components": [
+    {
+      "component_id": "mock_sinkhorn_001",
+      "domain": "optimal_transport",
+      "name": "Novel Sinkhorn Divergence",
+      "description": "Novel entropic regularization for optimal transport",
+      "complexity_level": "medium",
+      "expected_metric_gain": 0.015,
+      "novelty_score": 0.82,
+      "verification_required": true
+    },
+    {
+      "component_id": "mock_fisher_002",
+      "domain": "information_geometry",
+      "name": "Adaptive Fisher Metric",
+      "description": "Learning Fisher information metrics adaptively",
+      "complexity_level": "hard",
+      "expected_metric_gain": 0.018,
+      "novelty_score": 0.91,
+      "verification_required": true
+    }
+  ],
+  "total_components": 2,
+  "statistics": {
+    "average_metric_gain": 0.0165,
+    "average_novelty": 0.865,
+    "complexity_distribution": {
+      "easy": 0,
+      "medium": 1,
+      "hard": 1
+    }
+  }
+}

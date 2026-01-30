@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "math_discovery_1b267619_1769213571",
+  "start_time": "2026-01-23T16:12:51.746992",
+  "current_stage": "test",
+  "completed_stages": [
+    "test"
+  ],
+  "failed_stages": [],
+  "stage_data": {
+    "test": {
+      "status": "completed",
+      "timestamp": "2026-01-23T16:12:51.747033",
+      "data": {
+        "test": true
+      }
+    }
+  },
+  "resource_snapshots": [],
+  "checkpoint_data": {},
+  "run_metadata": {}
+}

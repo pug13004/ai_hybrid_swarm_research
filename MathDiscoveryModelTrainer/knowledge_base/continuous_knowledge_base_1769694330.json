@@ -1,0 +1,441 @@
+{
+  "agent": "MathDiscoveryModelTrainer",
+  "last_updated": "2026-01-29T05:45:30.548340",
+  "total_runs": 0,
+  "total_runtime_seconds": 0,
+  "domains_processed": [
+    "optimal_transport",
+    "information_geometry",
+    "tropical_algebra",
+    "symplectic_geometry",
+    "topology",
+    "category_theory",
+    "algebraic_topology",
+    "geometric_deep_learning",
+    "information_theory"
+  ],
+  "discovery_history": [
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548120",
+      "domain": "optimal_transport",
+      "component_id": "cont_optimal_transport_0_0",
+      "name": "Continuous Optimal Transport Component v0.0",
+      "expected_improvement": 0.0201,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548160",
+      "domain": "optimal_transport",
+      "component_id": "cont_optimal_transport_0_1",
+      "name": "Continuous Optimal Transport Component v0.1",
+      "expected_improvement": 0.0151,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548171",
+      "domain": "information_geometry",
+      "component_id": "cont_information_geometry_0_0",
+      "name": "Continuous Information Geometry Component v0.0",
+      "expected_improvement": 0.0205,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548177",
+      "domain": "information_geometry",
+      "component_id": "cont_information_geometry_0_1",
+      "name": "Continuous Information Geometry Component v0.1",
+      "expected_improvement": 0.0135,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548183",
+      "domain": "tropical_algebra",
+      "component_id": "cont_tropical_algebra_0_0",
+      "name": "Continuous Tropical Algebra Component v0.0",
+      "expected_improvement": 0.0198,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548188",
+      "domain": "tropical_algebra",
+      "component_id": "cont_tropical_algebra_0_1",
+      "name": "Continuous Tropical Algebra Component v0.1",
+      "expected_improvement": 0.0139,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548193",
+      "domain": "symplectic_geometry",
+      "component_id": "cont_symplectic_geometry_0_1",
+      "name": "Continuous Symplectic Geometry Component v0.1",
+      "expected_improvement": 0.0144,
+      "verified": true,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548200",
+      "domain": "symplectic_geometry",
+      "component_id": "cont_symplectic_geometry_0_0",
+      "name": "Continuous Symplectic Geometry Component v0.0",
+      "expected_improvement": 0.0118,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548213",
+      "domain": "topology",
+      "component_id": "cont_topology_0_0",
+      "name": "Continuous Topology Component v0.0",
+      "expected_improvement": 0.0119,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548227",
+      "domain": "topology",
+      "component_id": "cont_topology_0_1",
+      "name": "Continuous Topology Component v0.1",
+      "expected_improvement": 0.0111,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548234",
+      "domain": "category_theory",
+      "component_id": "cont_category_theory_0_0",
+      "name": "Continuous Category Theory Component v0.0",
+      "expected_improvement": 0.0188,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548241",
+      "domain": "category_theory",
+      "component_id": "cont_category_theory_0_1",
+      "name": "Continuous Category Theory Component v0.1",
+      "expected_improvement": 0.0174,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548249",
+      "domain": "algebraic_topology",
+      "component_id": "cont_algebraic_topology_0_1",
+      "name": "Continuous Algebraic Topology Component v0.1",
+      "expected_improvement": 0.02,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548256",
+      "domain": "algebraic_topology",
+      "component_id": "cont_algebraic_topology_0_0",
+      "name": "Continuous Algebraic Topology Component v0.0",
+      "expected_improvement": 0.011,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548263",
+      "domain": "geometric_deep_learning",
+      "component_id": "cont_geometric_deep_learning_0_1",
+      "name": "Continuous Geometric Deep Learning Component v0.1",
+      "expected_improvement": 0.0178,
+      "verified": true,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548269",
+      "domain": "geometric_deep_learning",
+      "component_id": "cont_geometric_deep_learning_0_0",
+      "name": "Continuous Geometric Deep Learning Component v0.0",
+      "expected_improvement": 0.0169,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548277",
+      "domain": "information_theory",
+      "component_id": "cont_information_theory_0_1",
+      "name": "Continuous Information Theory Component v0.1",
+      "expected_improvement": 0.0171,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-29T05:45:30.548284",
+      "domain": "information_theory",
+      "component_id": "cont_information_theory_0_0",
+      "name": "Continuous Information Theory Component v0.0",
+      "expected_improvement": 0.0107,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    }
+  ],
+  "best_components": [
+    {
+      "id": "cont_category_theory_0_0",
+      "domain": "category_theory",
+      "name": "Continuous Category Theory Component v0.0",
+      "type": "compositional_framework",
+      "formulation": "Learned mathematical structure for category_theory (iteration 0)",
+      "complexity": "medium",
+      "expected_improvement": 0.0188,
+      "novelty_score": 0.7,
+      "learned_from_history": true,
+      "success_rate_influence": 0.5,
+      "resource_efficiency": 0.5376,
+      "verified": true,
+      "verification_confidence": 0.918,
+      "deployable": true,
+      "actual_improvement": 0.0223
+    },
+    {
+      "id": "cont_algebraic_topology_0_1",
+      "domain": "algebraic_topology",
+      "name": "Continuous Algebraic Topology Component v0.1",
+      "type": "homology_analyzer",
+      "formulation": "Learned mathematical structure for algebraic_topology (iteration 0)",
+      "complexity": "medium",
+      "expected_improvement": 0.02,
+      "novelty_score": 0.7,
+      "learned_from_history": true,
+      "success_rate_influence": 0.5,
+      "resource_efficiency": 0.54,
+      "verified": true,
+      "verification_confidence": 0.918,
+      "deployable": true,
+      "actual_improvement": 0.0208
+    },
+    {
+      "id": "cont_category_theory_0_1",
+      "domain": "category_theory",
+      "name": "Continuous Category Theory Component v0.1",
+      "type": "compositional_framework",
+      "formulation": "Learned mathematical structure for category_theory (iteration 0)",
+      "complexity": "medium",
+      "expected_improvement": 0.0174,
+      "novelty_score": 0.7,
+      "learned_from_history": true,
+      "success_rate_influence": 0.5,
+      "resource_efficiency": 0.5347999999999999,
+      "verified": true,
+      "verification_confidence": 0.917,
+      "deployable": true,
+      "actual_improvement": 0.0192
+    },
+    {
+      "id": "cont_optimal_transport_0_0",
+      "domain": "optimal_transport",
+      "name": "Continuous Optimal Transport Component v0.0",
+      "type": "loss_function",
+      "formulation": "Learned mathematical structure for optimal_transport (iteration 0)",
+      "complexity": "hard",
+      "expected_improvement": 0.0201,
+      "novelty_score": 0.7,
+      "learned_from_history": true,
+      "success_rate_influence": 0.5,
+      "resource_efficiency": 0.5402,
+      "verified": true,
+      "verification_confidence": 0.818,
+      "deployable": true,
+      "actual_improvement": 0.0177
+    },
+    {
+      "id": "cont_tropical_algebra_0_1",
+      "domain": "tropical_algebra",
+      "name": "Continuous Tropical Algebra Component v0.1",
+      "type": "layer",
+      "formulation": "Learned mathematical structure for tropical_algebra (iteration 0)",
+      "complexity": "medium",
+      "expected_improvement": 0.0139,
+      "novelty_score": 0.7,
+      "learned_from_history": true,
+      "success_rate_influence": 0.5,
+      "resource_efficiency": 0.5278,
+      "verified": true,
+      "verification_confidence": 0.916,
+      "deployable": true,
+      "actual_improvement": 0.0164
+    },
+    {
+      "id": "cont_information_theory_0_0",
+      "domain": "information_theory",
+      "name": "Continuous Information Theory Component v0.0",
+      "type": "information_bottleneck",
+      "formulation": "Learned mathematical structure for information_theory (iteration 0)",
+      "complexity": "medium",
+      "expected_improvement": 0.0107,
+      "novelty_score": 0.7,
+      "learned_from_history": true,
+      "success_rate_influence": 0.5,
+      "resource_efficiency": 0.5214,
+      "verified": true,
+      "verification_confidence": 0.914,
+      "deployable": true,
+      "actual_improvement": 0.0113
+    },
+    {
+      "id": "cont_optimal_transport_0_1",
+      "domain": "optimal_transport",
+      "name": "Continuous Optimal Transport Component v0.1",
+      "type": "loss_function",
+      "formulation": "Learned mathematical structure for optimal_transport (iteration 0)",
+      "complexity": "medium",
+      "expected_improvement": 0.0151,
+      "novelty_score": 0.7,
+      "learned_from_history": true,
+      "success_rate_influence": 0.5,
+      "resource_efficiency": 0.5302,
+      "verified": true,
+      "verification_confidence": 0.916,
+      "deployable": true,
+      "actual_improvement": 0.0106
+    },
+    {
+      "id": "cont_geometric_deep_learning_0_0",
+      "domain": "geometric_deep_learning",
+      "name": "Continuous Geometric Deep Learning Component v0.0",
+      "type": "manifold_learner",
+      "formulation": "Learned mathematical structure for geometric_deep_learning (iteration 0)",
+      "complexity": "medium",
+      "expected_improvement": 0.0169,
+      "novelty_score": 0.7,
+      "learned_from_history": true,
+      "success_rate_influence": 0.5,
+      "resource_efficiency": 0.5338,
+      "verified": true,
+      "verification_confidence": 0.917,
+      "deployable": true,
+      "actual_improvement": 0.0106
+    },
+    {
+      "id": "cont_symplectic_geometry_0_0",
+      "domain": "symplectic_geometry",
+      "name": "Continuous Symplectic Geometry Component v0.0",
+      "type": "differential_equation",
+      "formulation": "Learned mathematical structure for symplectic_geometry (iteration 0)",
+      "complexity": "medium",
+      "expected_improvement": 0.0118,
+      "novelty_score": 0.7,
+      "learned_from_history": true,
+      "success_rate_influence": 0.5,
+      "resource_efficiency": 0.5236,
+      "verified": true,
+      "verification_confidence": 0.915,
+      "deployable": true,
+      "actual_improvement": 0.0094
+    },
+    {
+      "id": "cont_information_geometry_0_1",
+      "domain": "information_geometry",
+      "name": "Continuous Information Geometry Component v0.1",
+      "type": "optimizer",
+      "formulation": "Learned mathematical structure for information_geometry (iteration 0)",
+      "complexity": "medium",
+      "expected_improvement": 0.0135,
+      "novelty_score": 0.7,
+      "learned_from_history": true,
+      "success_rate_influence": 0.5,
+      "resource_efficiency": 0.527,
+      "verified": true,
+      "verification_confidence": 0.915,
+      "deployable": true,
+      "actual_improvement": 0.0089
+    }
+  ],
+  "performance_metrics": {
+    "total_discoveries": 18,
+    "total_deployable": 10,
+    "average_improvement": 0.01472,
+    "success_domains": {
+      "optimal_transport": {
+        "attempts": 2,
+        "successes": 2,
+        "success_rate": 1.0
+      },
+      "information_geometry": {
+        "attempts": 2,
+        "successes": 1,
+        "success_rate": 0.5
+      },
+      "tropical_algebra": {
+        "attempts": 2,
+        "successes": 1,
+        "success_rate": 0.5
+      },
+      "symplectic_geometry": {
+        "attempts": 2,
+        "successes": 1,
+        "success_rate": 0.5
+      },
+      "topology": {
+        "attempts": 2,
+        "successes": 0,
+        "success_rate": 0.0
+      },
+      "category_theory": {
+        "attempts": 2,
+        "successes": 2,
+        "success_rate": 1.0
+      },
+      "algebraic_topology": {
+        "attempts": 2,
+        "successes": 1,
+        "success_rate": 0.5
+      },
+      "geometric_deep_learning": {
+        "attempts": 2,
+        "successes": 1,
+        "success_rate": 0.5
+      },
+      "information_theory": {
+        "attempts": 2,
+        "successes": 1,
+        "success_rate": 0.5
+      }
+    }
+  }
+}

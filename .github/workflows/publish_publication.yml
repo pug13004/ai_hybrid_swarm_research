@@ -1,0 +1,46 @@
+name: Publish Publication PDFs
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-pdfs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v3
+
+      - name: Set up TeX Live
+        uses: steamroller/texlive-docker-action@v1
+        with:
+          # This action provides a TeX Live environment in a container
+          extra-packages: |
+            bibtex
+            makeglossaries
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y perl-fontconfig perl
+
+      - name: Build IEEE PDF (v2)
+        run: |
+          sudo apt-get install -y texlive-full biber
+          latexmk -pdf -file-line-error -interaction=nonstopmode papers/research_paper_swarm_ai_complete_ieee_v2.tex
+      - name: Build arXiv PDF
+        run: |
+          latexmk -pdf -file-line-error -interaction=nonstopmode papers/research_paper_swarm_ai_complete_arxiv.tex
+      - name: Build Beamer deck PDF
+        run: |
+          latexmk -pdf -file-line-error -interaction=nonstopmode papers/presentation_swarm_ai_complete_beamer.tex
+
+      - name: Upload PDFs as artifacts
+        uses: actions/upload-artifact@v3
+        with:
+          name: publication-pdfs
+          path: |
+            papers/research_paper_swarm_ai_complete_ieee_v2.pdf
+            papers/research_paper_swarm_ai_complete_arxiv.pdf
+            papers/presentation_swarm_ai_complete_beamer.pdf

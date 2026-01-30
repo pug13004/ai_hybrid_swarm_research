@@ -1,0 +1,266 @@
+{
+  "annotated_bibliography": {
+    "sam": {
+      "title": "Sharpness-aware Minimization for Efficiently Improving Generalization",
+      "authors": ["Pierre Foret", "Ariel Kleiner", "Hossein Mobahi", "Behnam Neyshabur"],
+      "venue": "ICLR 2021 Spotlight",
+      "year": 2021,
+      "url": "https://openreview.net/forum?id=6Tm1mposlrM",
+      "arxiv_url": "https://arxiv.org/abs/2102.11100",
+      "github_url": "https://github.com/google-research/sam",
+      "abstract": "Introduces Sharpness-Aware Minimization (SAM) that simultaneously minimizes loss value and loss sharpness by seeking parameters in neighborhoods with uniformly low loss. Formulated as a min-max optimization problem that can be efficiently solved with gradient descent.",
+      "key_contributions": [
+        "Novel min-max optimization formulation for flat minima",
+        "Improved generalization across CIFAR-{10,100}, ImageNet, and finetuning tasks",
+        "Built-in robustness to label noise comparable to specialized methods",
+        "Open-source implementation available"
+      ],
+      "mathematical_formulation": "min_θ E_{(x,y)~D}[max_{||δ||≤ρ} L(θ + δ, (x,y))]",
+      "computational_cost": "2x forward/backward passes per step",
+      "memory_requirements": "Negligible additional overhead"
+    },
+    "adabelief": {
+      "title": "AdaBelief Optimizer: Adapting Stepsizes by the Belief in Observed Gradients",
+      "authors": ["Juntang Zhuang", "Tommy Tang", "Yifan Ding", "Sekhar Tatikonda", "Nicha Dvornek", "Xenophon Papademetris", "James S. Duncan"],
+      "venue": "NeurIPS 2020 Spotlight",
+      "year": 2020,
+      "url": "https://papers.nips.cc/paper/2020/hash/d9d4f495e875a2e075a1a4a6e1b9770f-Abstract.html",
+      "arxiv_url": "https://arxiv.org/abs/2010.07468",
+      "github_url": "https://github.com/juntang-zhuang/Adabelief-Optimizer",
+      "abstract": "Proposes AdaBelief optimizer that adapts stepsize according to 'belief' in current gradient direction. Uses exponential moving average of gradients as prediction and adjusts stepsizes based on deviation from prediction.",
+      "key_contributions": [
+        "Fast convergence like adaptive methods (Adam)",
+        "Good generalization like SGD",
+        "Training stability for complex models like GANs",
+        "Minimal hyperparameter tuning required"
+      ],
+      "mathematical_formulation": "θ_t = θ_{t-1} - η * m_t / (sqrt(v_t) + ε), where belief guides v_t",
+      "computational_cost": "Similar to Adam",
+      "memory_requirements": "2x gradient moments like Adam"
+    },
+    "bohb": {
+      "title": "BOHB: Robust and Efficient Hyperparameter Optimization at Scale",
+      "authors": ["Stefan Falkner", "Aaron Klein", "Frank Hutter"],
+      "venue": "ICML 2018",
+      "year": 2018,
+      "url": "https://proceedings.mlr.press/v80/falkner18a.html",
+      "arxiv_url": "https://arxiv.org/abs/1807.01774",
+      "github_url": "https://github.com/automl/HpBandSter",
+      "abstract": "Combines Bayesian optimization and Hyperband to achieve strong anytime performance and fast convergence to optimal configurations. Uses TPE models for surrogate optimization integrated with successive halving.",
+      "key_contributions": [
+        "Combines Bayesian optimization guidance with Hyperband efficiency",
+        "Strong anytime performance with limited budgets",
+        "Effective parallel resource utilization",
+        "Consistently outperforms both BO and Hyperband"
+      ],
+      "mathematical_formulation": "Multi-armed bandit with Bayesian surrogate model",
+      "computational_cost": "Overhead from BO model training but minimal compared to model training",
+      "memory_requirements": "Low - stores configuration history"
+    },
+    "barlow_twins": {
+      "title": "Barlow Twins: Self-Supervised Learning via Redundancy Reduction",
+      "authors": ["Jure Zbontar", "Li Jing", "Ishan Misra", "Yann LeCun", "Stéphane Deny"],
+      "venue": "ICML 2021",
+      "year": 2021,
+      "url": "https://proceedings.mlr.press/v139/zbontar21a.html",
+      "arxiv_url": "https://arxiv.org/abs/2103.03230",
+      "github_url": "https://github.com/facebookresearch/barlowtwins",
+      "abstract": "Self-supervised learning method that makes cross-correlation matrix between embeddings of distorted sample pairs as close to identity matrix as possible. Naturally avoids collapse without large batches or architectural asymmetries.",
+      "key_contributions": [
+        "No large batch requirements (unlike SimCLR)",
+        "No architectural asymmetry needed (unlike BYOL)",
+        "Benefits from very high-dimensional output vectors",
+        "Robust to batch size variations"
+      ],
+      "mathematical_formulation": "L = Σ_i (1 - C_{ii})² + λ Σ_{i≠j} C_{ij}², where C is cross-correlation matrix",
+      "computational_cost": "2x forward passes for data augmentations",
+      "memory_requirements": "Cross-correlation matrix computation"
+    },
+    "efficientnet_v2": {
+      "title": "EfficientNetV2: Smaller Models and Faster Training",
+      "authors": ["Mingxing Tan", "Quoc V. Le"],
+      "venue": "ICML 2021",
+      "year": 2021,
+      "url": "https://proceedings.mlr.press/v139/tan21a.html",
+      "arxiv_url": "https://arxiv.org/abs/2104.00298",
+      "github_url": "https://github.com/google/automl/tree/master/efficientnetv2",
+      "abstract": "Improves EfficientNet with faster training speed and better parameter efficiency. Uses training-aware neural architecture search and progressive learning to significantly speed up training.",
+      "key_contributions": [
+        "Training-aware NAS for better speed-accuracy tradeoff",
+        "Progressive learning with adaptive image resizing",
+        "3x faster training and 6.8x better parameter efficiency",
+        "V2-S variant ~21M parameters suitable for 8GB VRAM"
+      ],
+      "mathematical_formulation": "Compound scaling with training efficiency objectives",
+      "computational_cost": "Reduced FLOPs compared to original EfficientNet",
+      "memory_requirements": "~21M parameters for V2-S variant"
+    },
+    "focal_loss": {
+      "title": "Focal Loss for Dense Object Detection",
+      "authors": ["Tsung-Yi Lin", "Priya Goyal", "Ross Girshick", "Kaiming He", "Piotr Dollár"],
+      "venue": "ICCV 2017",
+      "year": 2017,
+      "url": "https://openaccess.thecvf.com/content_ICCV_2017/html/Lin_Focal_Loss_for_ICCV_2017_paper.html",
+      "arxiv_url": "https://arxiv.org/abs/1708.02002",
+      "github_url": "https://github.com/facebookresearch/Detectron",
+      "abstract": "Addresses class imbalance by reshaping the standard cross-entropy loss such that it down-weights the loss assigned to well-classified examples. Focuses training on hard examples.",
+      "key_contributions": [
+        "Addresses extreme foreground-background class imbalance",
+        "Retains efficiency of cross-entropy loss",
+        "Simple to implement and integrate",
+        "Significant performance gains in object detection"
+      ],
+      "mathematical_formulation": "FL(p_t) = -α_t (1 - p_t)^γ log(p_t)",
+      "computational_cost": "Negligible overhead over cross-entropy",
+      "memory_requirements": "Same as standard cross-entropy"
+    },
+    "label_smoothing": {
+      "title": "Rethinking the Inception Architecture for Computer Vision",
+      "authors": ["Christian Szegedy", "Vincent Vanhoucke", "Sergey Ioffe", "Jonathon Shlens", "Zbigniew Wojna"],
+      "venue": "CVPR 2016",
+      "year": 2016,
+      "url": "https://openaccess.thecvf.com/content_cvpr_2016/html/Szegedy_Rethinking_the_Inception_CVPR_2016_paper.html",
+      "arxiv_url": "https://arxiv.org/abs/1512.00567",
+      "github_url": "https://github.com/tensorflow/models",
+      "abstract": "Introduces label smoothing regularization which prevents the model from becoming over-confident. Replaces hard one-hot labels with smoothed labels that assign small probability to non-target classes.",
+      "key_contributions": [
+        "Reduces model overconfidence",
+        "Improves calibration and generalization",
+        "Simple to implement with minimal overhead",
+        "Widely adopted in modern training pipelines"
+      ],
+      "mathematical_formulation": "y'_k = (1-ε) * y_k + ε/K for K classes",
+      "computational_cost": "Negligible overhead",
+      "memory_requirements": "Same as standard cross-entropy"
+    },
+    "swa": {
+      "title": "Averaging Weights Leads to Wider Optima and Better Generalization",
+      "authors": ["Pavel Izmailov", "Dmitry Podoprikhin", "Timur Garipov", "Dmitry Vetrov", "Andrew Gordon Wilson"],
+      "venue": "ICLR 2018",
+      "year": 2018,
+      "url": "https://openreview.net/forum?id=SkE3F-NqF",
+      "arxiv_url": "https://arxiv.org/abs/1803.05407",
+      "github_url": "https://github.com/timgaripov/swa",
+      "abstract": "Proposes Stochastic Weight Averaging (SWA) which averages weights of SGD trajectories with a modified learning rate schedule. Produces solutions corresponding to wider optima and improved generalization.",
+      "key_contributions": [
+        "Simple weight averaging improves generalization",
+        "Produces wider, flatter minima",
+        "Minimal computational overhead",
+        "Effective uncertainty estimation"
+      ],
+      "mathematical_formulation": "w_SWA = (1/n) Σ_{i=1 to n} w_i from last n epochs",
+      "computational_cost": "Minimal averaging cost",
+      "memory_requirements": "Stores average weights"
+    },
+    "pruning": {
+      "title": "Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding",
+      "authors": ["Song Han", "Huizi Mao", "William J. Dally"],
+      "venue": "ICLR 2016",
+      "year": 2016,
+      "url": "https://openreview.net/forum?id=S1JH3b50",
+      "arxiv_url": "https://arxiv.org/abs/1510.00149",
+      "github_url": "https://github.com/songhanca/DeepCompression",
+      "abstract": "Comprehensive compression pipeline combining pruning, trained quantization, and Huffman coding. Reduces model size by 35x to 49x without loss of prediction accuracy.",
+      "key_contributions": [
+        "Systematic pruning approach with retraining",
+        "Trained quantization for better compression",
+        "Huffman coding for additional compression",
+        "End-to-end compression pipeline"
+      ],
+      "mathematical_formulation": "Magnitude-based pruning: mask_ij = 1 if |W_ij| > threshold else 0",
+      "computational_cost": "Retraining cost after pruning",
+      "memory_requirements": "Sparse matrices or mask storage"
+    },
+    "quantization": {
+      "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+      "authors": ["Benoit Jacob", "Skirmantas Kligys", "Bo Chen", "Menglong Zhu", "Matthew Tang", "Andrew Howard", "Hartwig Adam", "Dmitry Kalenichenko"],
+      "venue": "CVPR 2018",
+      "year": 2018,
+      "url": "https://openaccess.thecvf.com/content_cvpr_2018/html/Jacob_Quantization_and_Training_CVPR_2018_paper.html",
+      "arxiv_url": "https://arxiv.org/abs/1712.05877",
+      "github_url": "https://github.com/tensorflow/tensorflow",
+      "abstract": "Describes quantization-aware training method that trains neural networks with simulated quantization effects. Enables efficient 8-bit integer arithmetic inference.",
+      "key_contributions": [
+        "Quantization-aware training for minimal accuracy loss",
+        "Integer-only arithmetic for inference acceleration",
+        "Fake quantization during training",
+        "4x model size reduction and speedup"
+      ],
+      "mathematical_formulation": "Q(x) = round(x/scale + zero_point)",
+      "computational_cost": "Fake quantization overhead during training",
+      "memory_requirements": "Scale and zero-point parameters per layer"
+    },
+    "cosine_annealing": {
+      "title": "SGDR: Stochastic Gradient Descent with Warm Restarts",
+      "authors": ["Ilya Loshchilov", "Frank Hutter"],
+      "venue": "ICLR 2017",
+      "year": 2017,
+      "url": "https://openreview.net/forum?id=BJYwwY9ll",
+      "arxiv_url": "https://arxiv.org/abs/1608.03983",
+      "github_url": "https://github.com/loshchil/sgdr",
+      "abstract": "Modifies learning rate schedule to periodically restart learning rate decay, enabling the optimizer to escape poor local minima and find better solutions.",
+      "key_contributions": [
+        "Periodic learning rate restarts",
+        "Automatic ensemble creation at restart points",
+        "Better convergence and generalization",
+        "Simple to implement"
+      ],
+      "mathematical_formulation": "η_t = η_min^i + 1/2 (η_max^i - η_min^i) (1 + cos(π T_cur^i / T_i))",
+      "computational_cost": "Simple learning rate computation",
+      "memory_requirements": "Negligible"
+    },
+    "lookahead": {
+      "title": "Lookahead Optimizer: k steps forward, 1 step back",
+      "authors": ["Michael R. Zhang", "James Lucas", "Jimmy Ba", "Geoffrey E. Hinton"],
+      "venue": "NIPS 2019",
+      "year": 2019,
+      "url": "https://papers.nips.cc/paper/2019/hash/6e90107d9a01a88731b4c4ef1b5819c8-Abstract.html",
+      "arxiv_url": "https://arxiv.org/abs/1907.08610",
+      "github_url": "https://github.com/alphadl/lookahead.pytorch",
+      "abstract": "Synthetic optimizer that periodically synchronizes fast weights updated by inner optimizer with slow weights. Improves stability and generalization across multiple optimizers.",
+      "key_contributions": [
+        "Dual weight system (fast and slow weights)",
+        "Improves stability of training",
+        "Better generalization across optimizers",
+        "Minimal hyperparameter tuning"
+      ],
+      "mathematical_formulation": "θ_slow = θ_slow + α (θ_fast - θ_slow)",
+      "computational_cost": "Parameter synchronization every k steps",
+      "memory_requirements": "Stores both fast and slow weights"
+    },
+    "feature_engineering": {
+      "title": "Deep Feature Synthesis: Towards Automating Data Science Workflows",
+      "authors": ["James Max Kanter", "Kalyan Veeramachaneni"],
+      "venue": "KDD 2015",
+      "year": 2015,
+      "url": "https://dl.acm.org/citation.cfm?id=2783284",
+      "arxiv_url": "https://arxiv.org/abs/1502.00424",
+      "github_url": "https://github.com/Featuretools/featuretools",
+      "abstract": "Introduces Deep Feature Synthesis (DFS) that automatically generates features for relational datasets by applying mathematical operations across relationships.",
+      "key_contributions": [
+        "Automated feature generation for structured data",
+        "Handles relational datasets effectively",
+        "Scalable to large datasets",
+        "Open-source implementation in Featuretools"
+      ],
+      "mathematical_formulation": "Recursively apply primitive functions to generate features",
+      "computational_cost": "Depends on data size and complexity",
+      "memory_requirements": "Feature storage and computation"
+    }
+  },
+  "implementation_priority": {
+    "core": ["sam", "adabelief", "efficientnet_v2", "focal_loss", "label_smoothing"],
+    "training": ["swa", "cosine_annealing", "lookahead"],
+    "compression": ["pruning", "quantization"],
+    "optimization": ["bohb"],
+    "self_supervised": ["barlow_twins"],
+    "feature_engineering": ["feature_engineering"]
+  },
+  "free_gpu_constraints": {
+    "max_batch_size": 32,
+    "max_parameters": 25000000,
+    "memory_optimization": ["gradient_checkpointing", "mixed_precision", "dynamic_batch_scaling"],
+    "early_stopping_ratio": 0.1,
+    "max_trials": 30
+  }
+}

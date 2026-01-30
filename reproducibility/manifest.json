@@ -1,0 +1,35 @@
+{
+  "bundle": {
+    "name": "ai_hybrid_swarm_research_publication",
+    "version": "draft",
+    "timestamp": "2026-01-30T06:55:00Z",
+    "files": [
+      {
+        "path": "final_publication_bundle/swarm_ai_publication_bundle_20260130_065256.zip",
+        "sha256": "REPLACE_WITH_ACTUAL_SHA256",
+        "size_bytes": 0,
+        "type": "archive",
+        "description": "Master publication bundle (IEEE + arXiv + Beamer sources)"
+      },
+      {
+        "path": "swarm_ai_repro_bundle_20260129_212651.zip",
+        "sha256": "REPLACE_WITH_ACTUAL_SHA256",
+        "size_bytes": 0,
+        "type": "archive",
+        "description": "Reproducibility bundle with logs and runbooks"
+      }
+    ]
+  },
+  "presets": {
+    "bucket": "YOUR_S3_OR_GCS_BUCKET",
+    "region": "YOUR_REGION",
+    "access": {
+      "type": "standard",
+      "method": "POST"
+    },
+    "urls": {
+      "master_bundle": "s3://YOUR_BUCKET_PATH/swarm_ai_publication_bundle_20260130_065256.zip",
+      "repro_bundle": "s3://YOUR_BUCKET_PATH/swarm_ai_repro_bundle_20260129_212651.zip"
+    }
+  }
+}

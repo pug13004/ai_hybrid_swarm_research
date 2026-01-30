@@ -1,0 +1,11 @@
+{
+  "owner": "pug13004",
+  "repo": "ai_hybrid_swarm_research",
+  "release_type": "draft",
+  "assets": [
+    {"path": "final_publication_bundle/swarm_ai_publication_bundle_20260130_065256.zip", "type": "archive"},
+    {"path": "swarm_ai_repro_bundle_20260129_212651.zip", "type": "archive"}
+  ],
+  "pdfs": [],
+  "consolidation": "one_release"
+}

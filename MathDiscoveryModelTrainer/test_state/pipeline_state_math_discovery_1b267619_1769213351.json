@@ -1,0 +1,36 @@
+{
+  "pipeline_id": "math_discovery_1b267619_1769213351",
+  "start_time": "2026-01-23T16:09:11.664491",
+  "current_stage": "test_stage",
+  "completed_stages": [
+    "test_stage"
+  ],
+  "failed_stages": [],
+  "stage_data": {
+    "test_stage": {
+      "status": "completed",
+      "timestamp": "2026-01-23T16:09:11.664602",
+      "data": {
+        "test": "data"
+      }
+    }
+  },
+  "resource_snapshots": [
+    {
+      "timestamp": 1769213351.6668806,
+      "datetime": "2026-01-23T16:09:11.666882",
+      "data": {
+        "gpu": {
+          "available": false
+        },
+        "cpu": {
+          "cpu_percent": 45.2,
+          "memory_percent": 67.8
+        },
+        "timestamp": 1769213351.666877
+      }
+    }
+  ],
+  "checkpoint_data": {},
+  "run_metadata": {}
+}

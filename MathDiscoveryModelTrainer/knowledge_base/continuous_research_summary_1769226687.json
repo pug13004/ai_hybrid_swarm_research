@@ -1,0 +1,60 @@
+{
+  "research_session": {
+    "start_time": "2026-01-23T19:51:17.176779",
+    "end_time": "2026-01-23T19:51:27.193841",
+    "total_runtime_seconds": 10.016691446304321,
+    "cycles_completed": 3
+  },
+  "discoveries": {
+    "total_discoveries": 52,
+    "deployable_components": 0,
+    "best_overall_component": null
+  },
+  "domain_performance": {
+    "optimal_transport": {
+      "attempts": 5,
+      "successes": 1,
+      "success_rate": 0.2
+    },
+    "information_geometry": {
+      "attempts": 7,
+      "successes": 3,
+      "success_rate": 0.42857142857142855
+    },
+    "tropical_algebra": {
+      "attempts": 7,
+      "successes": 4,
+      "success_rate": 0.5714285714285714
+    },
+    "symplectic_geometry": {
+      "attempts": 6,
+      "successes": 2,
+      "success_rate": 0.3333333333333333
+    },
+    "topology": {
+      "attempts": 4,
+      "successes": 1,
+      "success_rate": 0.25
+    },
+    "category_theory": {
+      "attempts": 7,
+      "successes": 4,
+      "success_rate": 0.5714285714285714
+    },
+    "algebraic_topology": {
+      "attempts": 4,
+      "successes": 0,
+      "success_rate": 0.0
+    },
+    "geometric_deep_learning": {
+      "attempts": 5,
+      "successes": 1,
+      "success_rate": 0.2
+    },
+    "information_theory": {
+      "attempts": 7,
+      "successes": 4,
+      "success_rate": 0.5714285714285714
+    }
+  }
+}

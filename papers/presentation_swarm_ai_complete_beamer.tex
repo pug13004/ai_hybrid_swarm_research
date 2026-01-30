@@ -1,0 +1,82 @@
+\documentclass{beamer}
+\usetheme{Madrid}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{hyperref}
+
+\title{Revolutionary Swarm-Integrated AI: A Comprehensive Study}
+\author{OpenCode AI Research Lab}
+\institute{OpenCode Research}
+\date{January 2026}
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Overview}
+  \begin{itemize}
+    \item Autonomous mathematical component discovery (9 domains, 50 components)
+    \item Swarm optimization (PSO, ACO, Firefly, ABC)
+    \item Multi-domain AI agent (NLP, Vision, Time Series, Recommendations, Tabular)
+    \item Edge deployment and production readiness
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{System Architecture}
+  % Reuse the diagram from the paper; embed simplified diagram here
+  \begin{center}
+    \begin{tikzpicture}[node distance=2.5cm, auto]
+      \node (core) [draw, rounded corners, fill=blue!20, minimum width=3.8cm, minimum height=2.0cm] {Core AI Layer};
+      \node (swarm) [draw, rounded corners, fill=green!20, right of=core, minimum width=3.8cm, minimum height=2.0cm] {Swarm Optimization};
+      \node (domain) [draw, rounded corners, fill=orange!20, below of=core, minimum width=5.5cm, minimum height=2.0cm] {Multi-Domain Interaction Layer};
+      \draw[->, thick] (core) -- (swarm);
+      \draw[->, thick] (swarm) -- (domain);
+      \draw[->, thick] (domain) -- (core);
+    \end{tikzpicture}
+  \end{center}
+  \caption{Three-layer architecture: Core AI, Swarm, and Multi-Domain Interfaces.}
+\end{frame}
+
+\begin{frame}{Swarm Optimization Methods}
+  \begin{itemize}
+    \item Particle Swarm Optimization (PSO)
+    \item Ant Colony Optimization (ACO)
+    \item Firefly Algorithm
+    \item Artificial Bee Colony (ABC)
+  \end{itemize}
+  \pause
+  Convergence and domain-specific performance vary; domain-aware selection recommended.
+\end{frame}
+
+\begin{frame}{Domain Pipelines & Components}
+  - NLP: Information Theory bottlenecks
+  - Vision: Geometric Deep Learning components
+  - Time Series: Optimal Transport-based signals
+  - Recommendations: Category Theory composites
+  - Tabular: Tropical Algebra with optimization
+  \pause
+  Multi-domain integration enables cross-domain sharing of components.
+\end{frame}
+
+\begin{frame}{Results Snapshot}
+  \begin{itemize}
+    \item Tabular: PSO best, +24,479% improvement
+    \item NLP: ABC best, +5.6% improvement
+    \item Time Series: ACO best, +41.77%
+    \item Edge deployment: viable with quantization and pruning
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Reproducibility & Data}
+  Reproduce by rerunning autonomous discovery, swarm framework, and domain tests as described in Appendix A of the main paper. All results are stored in knowledge_base/ and swarm_intelligence_results/.
+  \href{https://github.com/your-org/swarm-ai}{Code repository}
+\end{frame}
+
+\begin{frame}{Conclusions & Future Work}
+  - Domain-aware swarm optimization; autonomous discovery; edge deployment. \\ 
+  - Future directions: NAS for components, quantum-inspired swarms, richer telemetry.
+\end{frame}
+
+\begin{frame}{Appendix & Reproducibility}
+  - Repro steps, commands, and runbooks are provided in the main paper's Appendix.
+\end{frame}
+
+\end{document}

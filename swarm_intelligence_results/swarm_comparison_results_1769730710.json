@@ -1,0 +1,205 @@
+{
+  "timestamp": 1769730710.4560058,
+  "domain_results": {
+    "nlp": {
+      "domain": "nlp",
+      "algorithms": {
+        "Traditional": {
+          "avg_fitness": 0.7526048451741071,
+          "std_fitness": 0.02424565584023483,
+          "avg_time": 0.002572139104207357,
+          "all_fitnesses": [
+            0.7820668400509109,
+            0.7530649926594453,
+            0.7226827028119656
+          ]
+        },
+        "PSO": {
+          "avg_fitness": 0.7799421231492906,
+          "std_fitness": 0.005186864019344503,
+          "avg_time": 0.02823019027709961,
+          "improvement_vs_traditional": -3.6323547676416164,
+          "all_fitnesses": [
+            0.7742570480859593,
+            0.7867990446531209,
+            0.7787702767087916
+          ]
+        },
+        "ACO": {
+          "avg_fitness": 0.7605602144451163,
+          "std_fitness": 0.0286888284197391,
+          "avg_time": 0.0351560115814209,
+          "improvement_vs_traditional": -1.0570446525850987,
+          "all_fitnesses": [
+            0.7267841842083939,
+            0.7969150770286387,
+            0.7579813820983163
+          ]
+        },
+        "Firefly": {
+          "avg_fitness": 0.7714509190608098,
+          "std_fitness": 0.04693330684270323,
+          "avg_time": 0.06988215446472168,
+          "improvement_vs_traditional": -2.5041127502099507,
+          "all_fitnesses": [
+            0.7438040824817422,
+            0.7330168760920239,
+            0.8375317986086628
+          ]
+        },
+        "ABC": {
+          "avg_fitness": 0.7942302277026871,
+          "std_fitness": 0.019866894929016915,
+          "avg_time": 0.028854926427205402,
+          "improvement_vs_traditional": -5.530841688768357,
+          "all_fitnesses": [
+            0.821190246229475,
+            0.7875991834674809,
+            0.7739012534111055
+          ]
+        }
+      },
+      "best_method": "Traditional",
+      "best_fitness": 0.7526048451741071
+    },
+    "recommendation": {
+      "domain": "recommendation",
+      "algorithms": {
+        "Traditional": {
+          "avg_fitness": 3.390624218540877,
+          "std_fitness": 0.13086821976318344,
+          "avg_time": 0.0011239051818847656,
+          "all_fitnesses": [
+            3.553685729691994,
+            3.3849086600026714,
+            3.233278265927964
+          ]
+        },
+        "PSO": {
+          "avg_fitness": 3.3343213151247952,
+          "std_fitness": 0.16130396065696131,
+          "avg_time": 0.030222415924072266,
+          "improvement_vs_traditional": 1.6605468429146948,
+          "all_fitnesses": [
+            3.545250857673826,
+            3.1536235880032826,
+            3.3040894996972767
+          ]
+        },
+        "ACO": {
+          "avg_fitness": 3.252163773869349,
+          "std_fitness": 0.2269383486153814,
+          "avg_time": 0.0330204168955485,
+          "improvement_vs_traditional": 4.0836269591418475,
+          "all_fitnesses": [
+            3.420922057535708,
+            3.404199526615388,
+            2.9313697374569507
+          ]
+        },
+        "Firefly": {
+          "avg_fitness": 3.318572037707066,
+          "std_fitness": 0.09596560213806786,
+          "avg_time": 0.07268508275349934,
+          "improvement_vs_traditional": 2.1250417678199027,
+          "all_fitnesses": [
+            3.4536466269661874,
+            3.2396226138746513,
+            3.2624468722803592
+          ]
+        },
+        "ABC": {
+          "avg_fitness": 3.296294965494235,
+          "std_fitness": 0.15126906420066008,
+          "avg_time": 0.04191851615905762,
+          "improvement_vs_traditional": 2.782061560547564,
+          "all_fitnesses": [
+            3.178807948319031,
+            3.2002124579454323,
+            3.509864490218241
+          ]
+        }
+      },
+      "best_method": "ACO",
+      "best_fitness": 3.252163773869349
+    },
+    "tabular": {
+      "domain": "tabular",
+      "algorithms": {
+        "Traditional": {
+          "avg_fitness": 0.6878587554916565,
+          "std_fitness": 0.0,
+          "avg_time": 2.5510787963867188e-05,
+          "all_fitnesses": [
+            0.6878587554916565,
+            0.6878587554916565,
+            0.6878587554916565
+          ]
+        },
+        "PSO": {
+          "avg_fitness": 0.6878587554916565,
+          "std_fitness": 0.0,
+          "avg_time": 0.026505311330159504,
+          "improvement_vs_traditional": 0.0,
+          "all_fitnesses": [
+            0.6878587554916565,
+            0.6878587554916565,
+            0.6878587554916565
+          ]
+        },
+        "ACO": {
+          "avg_fitness": 0.6878587554916565,
+          "std_fitness": 0.0,
+          "avg_time": 0.03571939468383789,
+          "improvement_vs_traditional": 0.0,
+          "all_fitnesses": [
+            0.6878587554916565,
+            0.6878587554916565,
+            0.6878587554916565
+          ]
+        },
+        "Firefly": {
+          "avg_fitness": 0.6878587554916565,
+          "std_fitness": 0.0,
+          "avg_time": 0.06887284914652507,
+          "improvement_vs_traditional": 0.0,
+          "all_fitnesses": [
+            0.6878587554916565,
+            0.6878587554916565,
+            0.6878587554916565
+          ]
+        },
+        "ABC": {
+          "avg_fitness": 0.6878587554916565,
+          "std_fitness": 0.0,
+          "avg_time": 0.05233542124430338,
+          "improvement_vs_traditional": 0.0,
+          "all_fitnesses": [
+            0.6878587554916565,
+            0.6878587554916565,
+            0.6878587554916565
+          ]
+        }
+      },
+      "best_method": "PSO",
+      "best_fitness": 0.6878587554916565
+    }
+  },
+  "summary": {
+    "best_method_per_domain": {
+      "nlp": "Traditional",
+      "recommendation": "ACO",
+      "tabular": "PSO"
+    },
+    "method_wins": {
+      "Traditional": 1,
+      "PSO": 1,
+      "ACO": 1,
+      "Firefly": 0,
+      "ABC": 0
+    },
+    "best_overall_method": "PSO",
+    "average_swarm_improvement": -0.1727563940650844,
+    "total_domains_tested": 3
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "research_session": {
+    "start_time": "2026-01-29T15:45:40.671486",
+    "end_time": "2026-01-29T15:45:50.684024",
+    "total_runtime_seconds": 10.012117147445679,
+    "cycles_completed": 3
+  },
+  "discoveries": {
+    "total_discoveries": 50,
+    "deployable_components": 20,
+    "best_overall_component": {
+      "id": "cont_information_geometry_1_0",
+      "domain": "information_geometry",
+      "name": "Continuous Information Geometry Component v1.0",
+      "type": "optimizer",
+      "formulation": "Learned mathematical structure for information_geometry (iteration 1)",
+      "complexity": "hard",
+      "expected_improvement": 0.022,
+      "novelty_score": 0.72,
+      "learned_from_history": true,
+      "success_rate_influence": 0.5,
+      "resource_efficiency": 0.5940000000000001,
+      "verified": true,
+      "verification_confidence": 0.825,
+      "deployable": true,
+      "actual_improvement": 0.0245
+    }
+  },
+  "domain_performance": {
+    "optimal_transport": {
+      "attempts": 7,
+      "successes": 2,
+      "success_rate": 0.2857142857142857
+    },
+    "information_geometry": {
+      "attempts": 7,
+      "successes": 4,
+      "success_rate": 0.5714285714285714
+    },
+    "tropical_algebra": {
+      "attempts": 6,
+      "successes": 3,
+      "success_rate": 0.5
+    },
+    "symplectic_geometry": {
+      "attempts": 6,
+      "successes": 2,
+      "success_rate": 0.3333333333333333
+    },
+    "topology": {
+      "attempts": 6,
+      "successes": 4,
+      "success_rate": 0.6666666666666666
+    },
+    "category_theory": {
+      "attempts": 4,
+      "successes": 1,
+      "success_rate": 0.25
+    },
+    "algebraic_topology": {
+      "attempts": 4,
+      "successes": 2,
+      "success_rate": 0.5
+    },
+    "geometric_deep_learning": {
+      "attempts": 6,
+      "successes": 3,
+      "success_rate": 0.5
+    },
+    "information_theory": {
+      "attempts": 4,
+      "successes": 1,
+      "success_rate": 0.25
+    }
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "agent": "MathDiscoveryModelTrainer",
+  "last_updated": "2026-01-23T19:50:00.705181",
+  "total_runs": 1,
+  "total_runtime_seconds": 0.012191057205200195,
+  "domains_processed": [
+    "optimal_transport",
+    "information_geometry",
+    "tropical_algebra",
+    "symplectic_geometry",
+    "topology",
+    "category_theory",
+    "algebraic_topology",
+    "geometric_deep_learning",
+    "information_theory"
+  ],
+  "discovery_history": [
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694307",
+      "domain": "optimal_transport",
+      "component_id": "cont_optimal_transport_0_1",
+      "name": "Continuous Optimal Transport Component v0.1",
+      "expected_improvement": 0.018,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694338",
+      "domain": "optimal_transport",
+      "component_id": "cont_optimal_transport_0_0",
+      "name": "Continuous Optimal Transport Component v0.0",
+      "expected_improvement": 0.0109,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694354",
+      "domain": "information_geometry",
+      "component_id": "cont_information_geometry_0_1",
+      "name": "Continuous Information Geometry Component v0.1",
+      "expected_improvement": 0.0199,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694364",
+      "domain": "information_geometry",
+      "component_id": "cont_information_geometry_0_0",
+      "name": "Continuous Information Geometry Component v0.0",
+      "expected_improvement": 0.012,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694372",
+      "domain": "tropical_algebra",
+      "component_id": "cont_tropical_algebra_0_0",
+      "name": "Continuous Tropical Algebra Component v0.0",
+      "expected_improvement": 0.0193,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694380",
+      "domain": "tropical_algebra",
+      "component_id": "cont_tropical_algebra_0_1",
+      "name": "Continuous Tropical Algebra Component v0.1",
+      "expected_improvement": 0.0142,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694409",
+      "domain": "symplectic_geometry",
+      "component_id": "cont_symplectic_geometry_0_1",
+      "name": "Continuous Symplectic Geometry Component v0.1",
+      "expected_improvement": 0.0168,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694422",
+      "domain": "symplectic_geometry",
+      "component_id": "cont_symplectic_geometry_0_0",
+      "name": "Continuous Symplectic Geometry Component v0.0",
+      "expected_improvement": 0.0145,
+      "verified": true,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694434",
+      "domain": "topology",
+      "component_id": "cont_topology_0_1",
+      "name": "Continuous Topology Component v0.1",
+      "expected_improvement": 0.0194,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694451",
+      "domain": "topology",
+      "component_id": "cont_topology_0_0",
+      "name": "Continuous Topology Component v0.0",
+      "expected_improvement": 0.0117,
+      "verified": true,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694457",
+      "domain": "category_theory",
+      "component_id": "cont_category_theory_0_0",
+      "name": "Continuous Category Theory Component v0.0",
+      "expected_improvement": 0.0187,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694464",
+      "domain": "category_theory",
+      "component_id": "cont_category_theory_0_1",
+      "name": "Continuous Category Theory Component v0.1",
+      "expected_improvement": 0.0164,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694476",
+      "domain": "algebraic_topology",
+      "component_id": "cont_algebraic_topology_0_0",
+      "name": "Continuous Algebraic Topology Component v0.0",
+      "expected_improvement": 0.0194,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694484",
+      "domain": "algebraic_topology",
+      "component_id": "cont_algebraic_topology_0_1",
+      "name": "Continuous Algebraic Topology Component v0.1",
+      "expected_improvement": 0.0185,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694491",
+      "domain": "geometric_deep_learning",
+      "component_id": "cont_geometric_deep_learning_0_0",
+      "name": "Continuous Geometric Deep Learning Component v0.0",
+      "expected_improvement": 0.0189,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694498",
+      "domain": "geometric_deep_learning",
+      "component_id": "cont_geometric_deep_learning_0_1",
+      "name": "Continuous Geometric Deep Learning Component v0.1",
+      "expected_improvement": 0.0188,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694504",
+      "domain": "information_theory",
+      "component_id": "cont_information_theory_0_0",
+      "name": "Continuous Information Theory Component v0.0",
+      "expected_improvement": 0.0165,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 0,
+      "timestamp": "2026-01-23T19:49:45.694511",
+      "domain": "information_theory",
+      "component_id": "cont_information_theory_0_1",
+      "name": "Continuous Information Theory Component v0.1",
+      "expected_improvement": 0.0149,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705052",
+      "domain": "optimal_transport",
+      "component_id": "cont_optimal_transport_1_0",
+      "name": "Continuous Optimal Transport Component v1.0",
+      "expected_improvement": 0.0238,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705069",
+      "domain": "optimal_transport",
+      "component_id": "cont_optimal_transport_1_1",
+      "name": "Continuous Optimal Transport Component v1.1",
+      "expected_improvement": 0.0202,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705074",
+      "domain": "optimal_transport",
+      "component_id": "cont_optimal_transport_1_2",
+      "name": "Continuous Optimal Transport Component v1.2",
+      "expected_improvement": 0.0171,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705079",
+      "domain": "information_geometry",
+      "component_id": "cont_information_geometry_1_2",
+      "name": "Continuous Information Geometry Component v1.2",
+      "expected_improvement": 0.0227,
+      "verified": true,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705083",
+      "domain": "information_geometry",
+      "component_id": "cont_information_geometry_1_1",
+      "name": "Continuous Information Geometry Component v1.1",
+      "expected_improvement": 0.0176,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705087",
+      "domain": "information_geometry",
+      "component_id": "cont_information_geometry_1_0",
+      "name": "Continuous Information Geometry Component v1.0",
+      "expected_improvement": 0.0165,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705090",
+      "domain": "tropical_algebra",
+      "component_id": "cont_tropical_algebra_1_2",
+      "name": "Continuous Tropical Algebra Component v1.2",
+      "expected_improvement": 0.0216,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705095",
+      "domain": "tropical_algebra",
+      "component_id": "cont_tropical_algebra_1_0",
+      "name": "Continuous Tropical Algebra Component v1.0",
+      "expected_improvement": 0.0208,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705100",
+      "domain": "tropical_algebra",
+      "component_id": "cont_tropical_algebra_1_1",
+      "name": "Continuous Tropical Algebra Component v1.1",
+      "expected_improvement": 0.0206,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705104",
+      "domain": "symplectic_geometry",
+      "component_id": "cont_symplectic_geometry_1_0",
+      "name": "Continuous Symplectic Geometry Component v1.0",
+      "expected_improvement": 0.0176,
+      "verified": true,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705112",
+      "domain": "symplectic_geometry",
+      "component_id": "cont_symplectic_geometry_1_1",
+      "name": "Continuous Symplectic Geometry Component v1.1",
+      "expected_improvement": 0.0132,
+      "verified": true,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705116",
+      "domain": "topology",
+      "component_id": "cont_topology_1_0",
+      "name": "Continuous Topology Component v1.0",
+      "expected_improvement": 0.0153,
+      "verified": true,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705123",
+      "domain": "topology",
+      "component_id": "cont_topology_1_1",
+      "name": "Continuous Topology Component v1.1",
+      "expected_improvement": 0.0147,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705127",
+      "domain": "category_theory",
+      "component_id": "cont_category_theory_1_2",
+      "name": "Continuous Category Theory Component v1.2",
+      "expected_improvement": 0.025,
+      "verified": true,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705131",
+      "domain": "category_theory",
+      "component_id": "cont_category_theory_1_0",
+      "name": "Continuous Category Theory Component v1.0",
+      "expected_improvement": 0.0204,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705135",
+      "domain": "category_theory",
+      "component_id": "cont_category_theory_1_1",
+      "name": "Continuous Category Theory Component v1.1",
+      "expected_improvement": 0.0161,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705139",
+      "domain": "algebraic_topology",
+      "component_id": "cont_algebraic_topology_1_0",
+      "name": "Continuous Algebraic Topology Component v1.0",
+      "expected_improvement": 0.0208,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705143",
+      "domain": "algebraic_topology",
+      "component_id": "cont_algebraic_topology_1_1",
+      "name": "Continuous Algebraic Topology Component v1.1",
+      "expected_improvement": 0.0174,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705146",
+      "domain": "geometric_deep_learning",
+      "component_id": "cont_geometric_deep_learning_1_0",
+      "name": "Continuous Geometric Deep Learning Component v1.0",
+      "expected_improvement": 0.0175,
+      "verified": true,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705150",
+      "domain": "geometric_deep_learning",
+      "component_id": "cont_geometric_deep_learning_1_1",
+      "name": "Continuous Geometric Deep Learning Component v1.1",
+      "expected_improvement": 0.0132,
+      "verified": false,
+      "deployable": false,
+      "successful": false
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705154",
+      "domain": "information_theory",
+      "component_id": "cont_information_theory_1_1",
+      "name": "Continuous Information Theory Component v1.1",
+      "expected_improvement": 0.0211,
+      "verified": true,
+      "deployable": true,
+      "successful": true
+    },
+    {
+      "run_count": 1,
+      "timestamp": "2026-01-23T19:50:00.705157",
+      "domain": "information_theory",
+      "component_id": "cont_information_theory_1_0",
+      "name": "Continuous Information Theory Component v1.0",
+      "expected_improvement": 0.0157,
+      "verified": true,
+      "deployable": false,
+      "successful": false
+    }
+  ],
+  "best_components": [],
+  "performance_metrics": {
+    "total_discoveries": 40,
+    "total_deployable": 0,
+    "average_improvement": 0,
+    "success_domains": {
+      "optimal_transport": {
+        "attempts": 5,
+        "successes": 2,
+        "success_rate": 0.4
+      },
+      "information_geometry": {
+        "attempts": 5,
+        "successes": 4,
+        "success_rate": 0.8
+      },
+      "tropical_algebra": {
+        "attempts": 5,
+        "successes": 3,
+        "success_rate": 0.6
+      },
+      "symplectic_geometry": {
+        "attempts": 4,
+        "successes": 1,
+        "success_rate": 0.25
+      },
+      "topology": {
+        "attempts": 4,
+        "successes": 2,
+        "success_rate": 0.5
+      },
+      "category_theory": {
+        "attempts": 5,
+        "successes": 3,
+        "success_rate": 0.6
+      },
+      "algebraic_topology": {
+        "attempts": 4,
+        "successes": 1,
+        "success_rate": 0.25
+      },
+      "geometric_deep_learning": {
+        "attempts": 4,
+        "successes": 1,
+        "success_rate": 0.25
+      },
+      "information_theory": {
+        "attempts": 4,
+        "successes": 2,
+        "success_rate": 0.5
+      }
+    }
+  }
+}
